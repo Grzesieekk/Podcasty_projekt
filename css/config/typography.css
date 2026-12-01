@@ -1,0 +1,48 @@
+:root {
+  /* TEXT SIZE*/
+  --advert-text-size-d: 40px;
+  --advert-text-size-m: 28px;
+
+  --statistics-number-size-d: 50px;
+  --statistics-number-size-m: 30px;
+
+  --chart-title-size-d: 26px;
+  --chart-title-size-m: 22px;
+
+  --statistic-title-size-d: 13px;
+  --statistic-title-size-m: 12px;
+
+  --toplist-names-size: 16px;
+
+  /* LETTER SPACING */
+  --statistic-title-spacing: 0.06em;
+
+  /* CORNER RADIUS*/
+  --sidebar-radius: 26px;
+
+  --statistics-radius-d: 24px;
+  --statistics-radius-m: 20px;
+
+  --advert-radius-d: 28px;
+  --advert-radius-m: 24px;
+
+  --chart-column-radius-d: 12px;
+  --chart-column-radius-m: 10px;
+
+  --button-link-radius: 25px;
+
+  /* FONT WEIGHT*/
+  --weight-medium: 500;
+  --weight-high: 600;
+
+  /* OTHER */
+  --sidebar-width: 80px;
+
+  --chart-height-d: 220px;
+  --chart-height-m: 180px;
+
+  --chart-column-width-d: 54px;
+  --chart-column-width-m: 34px;
+
+  --chart-column-gap: 4px;
+}

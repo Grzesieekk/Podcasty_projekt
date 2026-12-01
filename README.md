@@ -1,4 +1,5 @@
 Podcasty_projekt
+Strona robiona jest pod mobile friendly
 
 Wymagania:
 
@@ -42,7 +43,7 @@ słupki (jasny / ciemny): Stoic #D9D3F7 / #8A75E0, Weekly Show #CFE3EE / #0F6E9C
 
 Typografia (desktop / mobile)
 
-tytuł karty odcinka: 40 / 28 px, 600
+tytuł karty odcinka: 40 / 28 px, 060
 
 liczby w statystykach: 50 / 30 px, 500
 
