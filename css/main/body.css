@@ -1,2 +1,25 @@
 @import "../config";
 @import "../local";
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Urbanist", sans-serif, Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  color: var(--deafult-text);
+}
+
+.small-icon {
+  height: 20px;
+  width: 20px;
+}
+
+.medium-icon {
+  height: 30px;
+  width: 30px;
+}
+
+.big-icon {
+  height: 60px;
+  width: 60px;
+}
