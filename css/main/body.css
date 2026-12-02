@@ -1,5 +1,7 @@
-@import "../config";
-@import "../local";
+@import "../config/color.css";
+@import "../config/typography.css";
+@import "../config/z-index.css";
+
 @import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
 
 body {
@@ -10,13 +12,13 @@ body {
 }
 
 .small-icon {
-  height: 20px;
-  width: 20px;
+  height: 15px;
+  width: 15px;
 }
 
 .medium-icon {
-  height: 30px;
-  width: 30px;
+  height: 20px;
+  width: 20px;
 }
 
 .big-icon {
