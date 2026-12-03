@@ -1,3 +1,60 @@
 @import "../config/color.css";
 @import "../config/typography.css";
 @import "../config/z-index.css";
+
+header {
+  margin-top: 2vh;
+  display: flex;
+  justify-content: space-between;
+}
+
+#mobile-logo {
+  display: none;
+}
+
+header > div#search-area {
+  margin-top: 2vh;
+  height: 50%;
+}
+
+#search-area > button {
+  margin-right: 10px;
+}
+
+#search-area > input {
+  border: 0;
+}
+
+header > div#profile-area {
+  display: flex;
+}
+
+#notifications-button {
+  margin-right: 20px;
+  margin-top: 2vh;
+}
+
+#profile-area > div {
+  margin-top: 1vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #ebebeb;
+  height: 55px;
+  width: 105px;
+  border-radius: 500px;
+}
+
+#configure-button {
+  padding-left: 10px;
+}
+#profile {
+  height: 48px;
+  width: 48px;
+  background-color: #c9c9c9;
+  border-radius: 100%;
+}
+
+#profile > span {
+  font-weight: 800;
+}

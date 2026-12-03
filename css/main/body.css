@@ -25,3 +25,14 @@ body {
   height: 60px;
   width: 60px;
 }
+
+button {
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
