@@ -23,6 +23,9 @@ header > div#search-area {
 
 #search-area > input {
   border: 0;
+  height: 50px;
+  width: 250px;
+  border-radius: 20px;
 }
 
 header > div#profile-area {
@@ -34,12 +37,16 @@ header > div#profile-area {
   margin-top: 2vh;
 }
 
+#profile-area {
+  margin-right: 45px;
+}
+
 #profile-area > div {
   margin-top: 1vh;
   display: flex;
   justify-content: space-around;
   align-items: center;
-  background-color: #ebebeb;
+  background-color: var(--chip-background);
   height: 55px;
   width: 105px;
   border-radius: 500px;
@@ -51,7 +58,7 @@ header > div#profile-area {
 #profile {
   height: 48px;
   width: 48px;
-  background-color: #c9c9c9;
+  background-color: #d4d4d4;
   border-radius: 100%;
 }
 
