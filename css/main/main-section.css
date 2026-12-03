@@ -10,8 +10,7 @@
 
 #top-part {
   display: flex;
-  margin-bottom: 10px;
-  justify-content: stretch;
+  margin-bottom: 30px;
 }
 
 #top-part > aside {
@@ -26,7 +25,7 @@
   flex-direction: column;
   justify-content: space-evenly;
   border: 1px solid var(--card-border);
-  height: 160px;
+  height: 150px;
   width: 250px;
   border-radius: var(--statistics-radius-d);
 }
@@ -60,12 +59,12 @@
 #advertisment {
   display: flex;
   background-color: var(--advert-background);
-  border-radius: var(--advert-radius-d);
-  height: 340px;
+  height: 320px;
   margin-right: 45px;
   width: 100%;
   align-items: center;
   justify-content: space-between;
+  border-radius: var(--advert-radius-d);
 }
 
 #advertisment > img {
@@ -103,7 +102,7 @@
   background-color: white;
   width: 120px;
   height: 50px;
-  border-radius: 500px;
+  border-radius: var(--button-link-radius);
   margin-bottom: 70px;
   font-weight: var(--weight-high);
 }
@@ -111,4 +110,58 @@
 /* BOTTOM PART */
 #bottom-part {
   display: flex;
+  justify-content: space-between;
+}
+
+#bottom-part > aside {
+  display: flex;
+  flex-direction: column;
+  margin-left: 50px;
+  width: 350px;
+  padding-right: 45px;
+}
+
+#list-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+#list-buttons button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 35px;
+  width: 45%;
+  border-radius: var(--button-link-radius);
+  font-size: 13px;
+  font-weight: var(--weight-high);
+}
+
+#top-podcasters {
+  background-color: black;
+  color: white;
+}
+
+#bottom-part > aside > ul {
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  gap: 20px;
+}
+
+#bottom-part > aside > ul > li {
+  display: flex;
+}
+
+.toplist-text {
+  padding-left: 15px;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name-and-artist {
+  display: flex;
+  flex-direction: column;
 }

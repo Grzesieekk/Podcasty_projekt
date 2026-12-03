@@ -22,19 +22,24 @@ body {
 }
 
 .big-icon {
-  height: 60px;
-  width: 60px;
+  height: 48px;
+  width: 48px;
 }
 
 button {
   border: 0;
   background-color: transparent;
   cursor: pointer;
+  border-radius: var(--button-link-radius);
 }
 
 button:hover {
   transform: scale(1.05);
   transition: 0.2s;
+}
+
+a {
+  border-radius: var(--button-link-radius);
 }
 
 a:hover {
