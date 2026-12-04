@@ -165,3 +165,60 @@
   display: flex;
   flex-direction: column;
 }
+
+#chart-section {
+  display: flex;
+  width: 80%;
+  flex-direction: column;
+}
+
+#chart-section > h3 {
+  font-size: var(--chart-title-size-d);
+  font-weight: var(--weight-high);
+}
+
+#chart {
+  display: flex;
+  width: 100%;
+  margin-top: 20px;
+  height: var(--chart-height-d);
+}
+
+#chart-backlayer {
+  display: flex;
+  width: 100%;
+  z-index: 1;
+}
+
+#chart-backlayer > div {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  gap: 35px;
+  align-items: end;
+  margin-right: 20px;
+}
+
+#stopnie {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 50px;
+}
+
+#stopnie > li {
+  border-top: 0.25px dashed var(--chart-line);
+}
+
+#stopnie:last-child {
+  border-color: transparent;
+}
+/* Trzbea zrobić aby pos absolute w front layer nie ignorowal toplisty*/
+#chart-frontlayer {
+  display: flex;
+  z-index: var(--chart-column-index);
+  position: absolute;
+  margin-left: 50px;
+  height: var(--chart-height-d);
+}

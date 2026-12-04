@@ -6,4 +6,5 @@ main {
   display: flex;
   flex-direction: column;
   width: 100vw;
+  margin-left: 20px;
 }
