@@ -1,6 +1,5 @@
 @import "../config/color.css";
 @import "../config/typography.css";
-@import "../config/z-index.css";
 
 header {
   margin-top: 2vh;
@@ -26,6 +25,7 @@ header > div#search-area {
   height: 50px;
   width: 250px;
   border-radius: 20px;
+  background-color: transparent;
 }
 
 header > div#profile-area {
@@ -35,10 +35,6 @@ header > div#profile-area {
 #notifications-button {
   margin-right: 20px;
   margin-top: 2vh;
-}
-
-#profile-area {
-  margin-right: 45px;
 }
 
 #profile-area > div {

@@ -1,10 +1,10 @@
 @import "../config/color.css";
 @import "../config/typography.css";
-@import "../config/z-index.css";
 
 main {
   display: flex;
   flex-direction: column;
   width: 100vw;
   margin-left: 20px;
+  margin-right: 45px;
 }

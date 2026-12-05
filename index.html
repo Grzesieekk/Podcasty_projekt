@@ -18,52 +18,47 @@
   <body>
     <!-- SIDEBAR -->
     <nav id="sidebar">
+      <img class="big-icon" src="assets/logosvg-white.svg" alt="logo" />
       <ul>
-        <li>
-          <img class="big-icon" src="assets/logosvg-white.svg" alt="logo" />
-        </li>
-        <li>
-          <a href="#"
-            ><img src="assets/home-white.svg" alt="Home" class="medium-icon"
-          /></a>
+        <li class="sidebar-link" id="selected-sidebar">
+          <a href="#">
+            <img src="assets/home-white.svg" alt="Home" class="medium-icon">
+          </a>
         </li>
 
-        <li>
-          <a href="#"
-            ><img
+        <li class="sidebar-link">
+          <a href="#">
+            <img
               src="assets/comment-gray.svg"
               alt="Podcasts"
-              class="medium-icon"
-          /></a>
+              class="medium-icon">
+          </a>
         </li>
 
-        <li>
-          <a href="#"
-            ><img
+        <li class="sidebar-link">
+          <a href="#">
+            <img
               src="assets/chart-pie-alt-gray.svg"
               alt="Top Performing"
-              class="medium-icon"
-          /></a>
+              class="medium-icon">
+          </a>
         </li>
 
-        <li>
+        <li class="sidebar-link">
           <a href="#">
             <img
               src="assets/users-gray.svg"
               alt="Podcasters"
-              class="medium-icon"
-          /></a>
-        </li>
-
-        <li>
-          <a href="#">
-            <img
-              src="assets/settings-gray.svg"
-              alt="settings"
-              class="medium-icon"
-          /></a>
+              class="medium-icon">
+          </a>
         </li>
       </ul>
+      <a href="#" id="settings-sidebar" class="sidebar-link">
+        <img
+          src="assets/settings-gray.svg"
+          alt="settings"
+          class="medium-icon">
+      </a>
     </nav>
 
     <main>
@@ -108,7 +103,7 @@
       <div id="main-section">
         <div id="top-part">
           <aside>
-            <div class="statistics">
+            <div class="statistics interactable">
               <div>
                 <div class="statistics-chip">
                   <strong>+16%</strong>
@@ -124,7 +119,7 @@
               <h2>188,611</h2>
             </div>
 
-            <div class="statistics">
+            <div class="statistics interactable">
               <div>
                 <div class="statistics-chip">
                   <strong>+8%</strong>
@@ -175,38 +170,40 @@
               </div>
               <ul id="chart-frontlayer">
                 <li>
-                  <div id="stoic-2"></div>
-                  <div id="stoic-1"></div>
-                  <span>Stoic</span>
+                  <div class="chart-column" id="stoic-1"></div>
+                  <div class="chart-column" id="stoic-2"></div>
+                  <span class="chart-column-text">Stoic</span>
                 </li>
 
                 <li>
-                  <div id="ws-1"></div>
-                  <div id="ws-2"></div>
-                  <span>Weekly Show</span>
+                  <div class="chart-column" id="ws-1"></div>
+                  <div class="chart-column" id="ws-2"></div>
+                  <span class="chart-column-text">Weekly Show</span>
                 </li>
 
                 <li>
-                  <div id="sp-1"></div>
-                  <div id="sp-2"></div>
-                  <span>Stereo Pro</span>
+                  <div class="chart-column" id="sp-1"></div>
+                  <div class="chart-column" id="sp-2"></div>
+                  <span class="chart-column-text">Stereo Pro</span>
                 </li>
 
                 <li>
-                  <div id="downloads-chart-popup">
-                    <span>Downloads</span>
-                    <span id="featured">•</span>
+                  <div id="downloads-chart-popup" class="interactable">
+                    <div>
+                      <span>Downloads</span>
+                      <span id="featured">•</span>
+                    </div>
                     <strong>80k</strong>
                   </div>
-                  <div id="rp-1"></div>
-                  <div id="rp-2"></div>
-                  <span>Run Podcast</span>
+                  <div class="chart-column" id="rp-1"></div>
+                  <div class="chart-column" id="rp-2"></div>
+                  <span class="chart-column-text">Run Podcast</span>
                 </li>
 
                 <li>
-                  <div id="mb-1"></div>
-                  <div id="mb-2"></div>
-                  <span>Morning Brew</span>
+                  <div class="chart-column" id="mb-1"></div>
+                  <div class="chart-column" id="mb-2"></div>
+                  <span class="chart-column-text">Morning Brew</span>
                 </li>
               </ul>
             </div>

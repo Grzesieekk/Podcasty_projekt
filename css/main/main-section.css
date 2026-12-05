@@ -1,13 +1,12 @@
 @import "../config/color.css";
 @import "../config/typography.css";
-@import "../config/z-index.css";
 
 #main-section {
   margin-top: 30px;
 }
 
 /* TOP PART */
-
+/* --------------------------------- */
 #top-part {
   display: flex;
   margin-bottom: 30px;
@@ -60,7 +59,6 @@
   display: flex;
   background-color: var(--advert-background);
   height: 320px;
-  margin-right: 45px;
   width: 100%;
   align-items: center;
   justify-content: space-between;
@@ -106,8 +104,11 @@
   margin-bottom: 70px;
   font-weight: var(--weight-high);
 }
+/* --------------------------------- */
+
 
 /* BOTTOM PART */
+/* --------------------------------- */
 #bottom-part {
   display: flex;
   justify-content: space-between;
@@ -118,7 +119,6 @@
   flex-direction: column;
   margin-left: 50px;
   width: 350px;
-  padding-right: 45px;
 }
 
 #list-buttons {
@@ -214,11 +214,132 @@
 #stopnie:last-child {
   border-color: transparent;
 }
-/* Trzbea zrobić aby pos absolute w front layer nie ignorowal toplisty*/
+
 #chart-frontlayer {
   display: flex;
-  z-index: var(--chart-column-index);
+  z-index: 2;
   position: absolute;
   margin-left: 50px;
   height: var(--chart-height-d);
+  width: calc(90% - 410px );
+  justify-content: space-evenly;
+  align-items: end;
+  margin-top: 40px;
+  
 }
+
+#chart-frontlayer > li {
+  display: flex;
+  flex-direction: column;
+  width: calc(var(--chart-column-width-d) + 60px);
+  align-items: center;
+  gap: var(--chart-column-gap);
+  
+}
+
+.chart-column {
+  border-radius: var(--chart-column-radius-d);
+  width: var(--chart-column-width-d)
+}
+
+
+/* KOLUMNY */
+/* --------------------------------- */
+#stoic-1 {
+  background-color: var(--chart-a);
+  height: 90px;
+}
+
+#stoic-2 {
+  background-color: var(--chart-b);
+  height: 90px;
+}
+
+#ws-1 {
+  background-color: var(--chart-c);
+  height: 60px;
+}
+
+#ws-2 {
+  background-color: var(--chart-d);
+  height: 80px;
+}
+
+#sp-1 {
+  background-color: var(--chart-e);
+  height: 45px;
+}
+
+#sp-2 {
+  background-color: var(--chart-f);
+  height: 60px;
+}
+
+#rp-1 {
+  background-color: var(--chart-g);
+  height: 40px;
+}
+
+#rp-2 {
+  background-color: var(--chart-h);
+  height: 50px;
+}
+
+#mb-1 {
+  background-color: var(--chart-i);
+  height: 35px;
+}
+
+#mb-2 {
+  background-color: var(--chart-j);
+  height: 40px;
+}
+/* --------------------------------- */
+
+#downloads-chart-popup {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--chart-downloads);
+  border-radius: var(--chart-column-radius-d);
+  margin-bottom: 10px;
+  height: 60px;
+  width: 100%;
+  align-items: start;
+  justify-content: center;
+  gap: 1px;
+}
+
+#downloads-chart-popup > div {
+  display: flex;
+  gap:10px;
+  padding-left: 15px;
+  padding-top: 5px;
+}
+
+#downloads-chart-popup > div:first-child {
+  color: rgb(184, 184, 184);
+  font-size: 14px;
+}
+
+#featured {
+  color: var(--chart-downloads-notification);
+  scale: 6;
+  padding-bottom: 1px;
+  padding-inline: 5px ;
+}
+
+#downloads-chart-popup > strong {
+  color: white;
+  font-weight: var(--weight-high);
+  font-size: 20px;
+  padding-left: 15px;
+  
+}
+.chart-column-text {
+  margin-top: 15px;
+  color:rgb(84, 84, 84);
+  font-weight: var(--weight-medium);
+}
+
+
+/* --------------------------------- */
