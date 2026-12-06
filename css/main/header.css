@@ -9,6 +9,10 @@ header {
 
 #mobile-logo {
   display: none;
+  background-color: var(--sidebar-color);
+  width: 48px;
+  height: 48px;
+  border-radius: 15px ;
 }
 
 header > div#search-area {
@@ -35,6 +39,8 @@ header > div#profile-area {
 #notifications-button {
   margin-right: 20px;
   margin-top: 2vh;
+  height: 48px;
+  width: 48px;
 }
 
 #profile-area > div {
@@ -59,4 +65,20 @@ header > div#profile-area {
 
 #profile > span {
   font-weight: 800;
+}
+
+
+/* MOBILE */
+@media (max-width: 390px ){
+  #mobile-logo {
+    display: flex;
+  }
+
+  #search-area > input {
+    display: none;
+  }
+
+  #notifications-button {
+  margin-right: 5px;
+}
 }

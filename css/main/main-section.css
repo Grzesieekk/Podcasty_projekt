@@ -343,3 +343,11 @@
 
 
 /* --------------------------------- */
+
+/* MOBILE */
+
+@media (max-width: 390px){
+  #top-part{
+    flex-direction: column-reverse;
+  }
+}

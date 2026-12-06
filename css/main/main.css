@@ -8,3 +8,11 @@ main {
   margin-left: 20px;
   margin-right: 45px;
 }
+
+@media (max-width : 390px){
+  main {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 20px;
+  }
+}

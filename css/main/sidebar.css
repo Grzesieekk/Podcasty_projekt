@@ -1,6 +1,7 @@
 @import "../config/color.css";
 @import "../config/typography.css";
 
+
 #sidebar {
   display: flex;
   flex-direction: column;
@@ -29,6 +30,7 @@
   transform: scale(1.05);
   transition: 0.2s;
   background-color: #2b2b309b;
+  cursor: pointer;
 }
 
 .sidebar-link {
@@ -52,6 +54,36 @@
   display: flex;
   flex-direction: column;
   gap: 35px;
-  margin-bottom: 30vh;
+  margin-bottom: 20vh;
 }
   
+/* MOBILE */
+
+@media (max-width: 390px){
+  #sidebar {
+    display: flex;
+    flex-direction: row;
+    width: 95vw;
+    height: 70px;
+    margin-inline: 2.5vw;
+    margin-block: 20px;
+    justify-content: space-evenly;
+
+  }
+  #sidebar > img {
+    display: none;
+  }
+
+  #settings-sidebar {
+    margin-bottom: 0px;
+    margin-right: 10px;
+  }
+
+  #sidebar > ul {
+    flex-direction: row;
+    margin-bottom: 0px;
+    margin-left: 10px;
+    gap:15px;
+  }
+
+}
