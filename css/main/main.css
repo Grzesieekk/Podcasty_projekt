@@ -9,10 +9,9 @@ main {
   margin-right: 45px;
 }
 
-@media (max-width : 390px){
+@media (max-width: 390px) {
   main {
-    margin-left: 0px;
-    margin-right: 0px;
+    margin-inline: 10px;
     margin-bottom: 20px;
   }
 }

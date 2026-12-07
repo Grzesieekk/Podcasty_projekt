@@ -5,14 +5,19 @@ header {
   margin-top: 2vh;
   display: flex;
   justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 5;
 }
 
 #mobile-logo {
   display: none;
   background-color: var(--sidebar-color);
   width: 48px;
-  height: 48px;
-  border-radius: 15px ;
+  height: auto;
+  border-radius: 15px;
+  margin-bottom: 10px;
 }
 
 header > div#search-area {
@@ -67,18 +72,36 @@ header > div#profile-area {
   font-weight: 800;
 }
 
-
 /* MOBILE */
-@media (max-width: 390px ){
+@media (max-width: 390px) {
   #mobile-logo {
     display: flex;
   }
-
+  #search-area {
+    display: flex;
+    flex-direction: row-reverse;
+  }
   #search-area > input {
     display: none;
   }
+  #search-area > button > img {
+    width: 20px;
+    height: 20px;
+  }
+  #search-area > button {
+    margin-left: 45vw;
+    margin-bottom: 10px;
+  }
 
   #notifications-button {
-  margin-right: 5px;
-}
+    margin-right: 5px;
+  }
+  #profile-area > div {
+    background-color: transparent;
+    width: 48px;
+    margin-right: 10px;
+  }
+  #configure-button {
+    display: none;
+  }
 }

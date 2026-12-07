@@ -1,7 +1,6 @@
 @import "../config/color.css";
 @import "../config/typography.css";
 
-
 #sidebar {
   display: flex;
   flex-direction: column;
@@ -15,7 +14,6 @@
   top: 0;
   align-items: center;
   justify-content: space-between;
-  
 }
 
 #sidebar > img {
@@ -56,19 +54,23 @@
   gap: 35px;
   margin-bottom: 20vh;
 }
-  
+
 /* MOBILE */
 
-@media (max-width: 390px){
+@media (max-width: 390px) {
   #sidebar {
     display: flex;
     flex-direction: row;
-    width: 95vw;
+    position: fixed;
+    top: auto;
+    bottom: 15px;
+    left: 20px;
+    right: 20px;
+    z-index: 10;
+    width: auto;
     height: 70px;
-    margin-inline: 2.5vw;
-    margin-block: 20px;
+    margin: 0;
     justify-content: space-evenly;
-
   }
   #sidebar > img {
     display: none;
@@ -83,7 +85,6 @@
     flex-direction: row;
     margin-bottom: 0px;
     margin-left: 10px;
-    gap:15px;
+    gap: 15px;
   }
-
 }

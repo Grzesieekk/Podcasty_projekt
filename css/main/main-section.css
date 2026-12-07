@@ -106,7 +106,6 @@
 }
 /* --------------------------------- */
 
-
 /* BOTTOM PART */
 /* --------------------------------- */
 #bottom-part {
@@ -182,6 +181,7 @@
   width: 100%;
   margin-top: 20px;
   height: var(--chart-height-d);
+  margin-bottom: 30px;
 }
 
 #chart-backlayer {
@@ -221,11 +221,10 @@
   position: absolute;
   margin-left: 50px;
   height: var(--chart-height-d);
-  width: calc(90% - 410px );
+  width: calc(90% - 410px);
   justify-content: space-evenly;
   align-items: end;
   margin-top: 40px;
-  
 }
 
 #chart-frontlayer > li {
@@ -234,14 +233,12 @@
   width: calc(var(--chart-column-width-d) + 60px);
   align-items: center;
   gap: var(--chart-column-gap);
-  
 }
 
 .chart-column {
   border-radius: var(--chart-column-radius-d);
-  width: var(--chart-column-width-d)
+  width: var(--chart-column-width-d);
 }
-
 
 /* KOLUMNY */
 /* --------------------------------- */
@@ -298,20 +295,22 @@
 
 #downloads-chart-popup {
   display: flex;
+  position: absolute;
   flex-direction: column;
   background-color: var(--chart-downloads);
   border-radius: var(--chart-column-radius-d);
   margin-bottom: 10px;
   height: 60px;
-  width: 100%;
+  width: 110px;
   align-items: start;
   justify-content: center;
   gap: 1px;
+  top: 2px;
 }
 
 #downloads-chart-popup > div {
   display: flex;
-  gap:10px;
+  gap: 10px;
   padding-left: 15px;
   padding-top: 5px;
 }
@@ -325,7 +324,7 @@
   color: var(--chart-downloads-notification);
   scale: 6;
   padding-bottom: 1px;
-  padding-inline: 5px ;
+  padding-inline: 5px;
 }
 
 #downloads-chart-popup > strong {
@@ -333,21 +332,153 @@
   font-weight: var(--weight-high);
   font-size: 20px;
   padding-left: 15px;
-  
 }
 .chart-column-text {
   margin-top: 15px;
-  color:rgb(84, 84, 84);
+  color: rgb(84, 84, 84);
   font-weight: var(--weight-medium);
 }
-
 
 /* --------------------------------- */
 
 /* MOBILE */
 
-@media (max-width: 390px){
-  #top-part{
+@media (max-width: 1000px) {
+  #top-part {
     flex-direction: column-reverse;
+  }
+  #bottom-part {
+    flex-direction: column;
+  }
+  #top-part > aside {
+    width: 100%;
+    flex-direction: row;
+    margin-right: 0px;
+    margin-top: 20px;
+    justify-content: space-evenly;
+  }
+
+  .statistics {
+    border-radius: var(--statistics-radius-m);
+    width: 50%;
+  }
+
+  .statistics > div {
+    flex-direction: column;
+    align-items: start;
+    font-size: var(--statistic-title-size-m);
+  }
+
+  .statistics > h2 {
+    padding-left: 20px;
+    font-size: var(--statistics-number-size-m);
+    font-weight: var(--weight-high);
+  }
+
+  #advertisment {
+    height: 250px;
+    border-radius: var(--advert-radius-m);
+  }
+
+  #advertisment > img {
+    padding-right: 10px;
+  }
+
+  #advertisment > div {
+    padding-left: 20px;
+  }
+
+  #advert-text {
+    padding-top: 15px;
+  }
+
+  #advert-text > h2 {
+    font-size: var(--advert-text-size-m);
+    max-width: 100%;
+  }
+
+  #advertisment > div > a {
+    margin-bottom: 50px;
+  }
+
+  #bottom-part > aside {
+    margin-top: 60px;
+    margin-left: 0px;
+    margin-bottom: 20px;
+  }
+
+  #list-buttons button {
+    width: 35%;
+  }
+
+  #bottom-part > aside > ul {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    gap: 20px;
+  }
+
+  #bottom-part > aside > ul > li {
+    display: flex;
+  }
+
+  #chart-section > h3 {
+    font-size: var(--chart-title-size-m);
+  }
+
+  #chart {
+    height: var(--chart-height-m);
+    position: relative;
+  }
+
+  #chart-frontlayer {
+    display: flex;
+    z-index: 2;
+    position: absolute;
+    margin-left: 50px;
+    height: var(--chart-height-m);
+    width: calc(100% - 50px);
+    justify-content: space-between;
+    align-items: end;
+    margin-top: 70px;
+  }
+
+  #chart-frontlayer > li {
+    width: 30%;
+  }
+
+  #chart-frontlayer > li > span {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    font-size: 12px;
+    height: 20px;
+  }
+  .chart-column {
+    border-radius: var(--chart-column-radius-m);
+    width: var(--chart-column-width-m);
+  }
+
+  #chart-section {
+    width: 100%;
+  }
+
+  #downloads-chart-popup {
+    border-radius: var(--chart-column-radius-m);
+    width: 110px;
+  }
+
+  #downloads-chart-popup > div {
+    gap: 2px;
+    padding-left: 10px;
+    padding-top: 2px;
+  }
+
+  #featured {
+    padding-inline: 10px;
+  }
+
+  #downloads-chart-popup > strong {
+    padding-left: 10px;
   }
 }
